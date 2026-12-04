@@ -7,6 +7,7 @@ const publishedPaths = [
 	'_astro',
 	'about',
 	'cv',
+	'documents',
 	'images',
 	'notes',
 	'record',

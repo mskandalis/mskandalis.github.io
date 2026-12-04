@@ -1,5 +1,6 @@
 import aristotleBibtex from './aristotle-2016.bib?raw';
 import globalPiqaBibtex from './global-piqa.bib?raw';
+import miwai2027Bibtex from './miwai-2027.bib?raw';
 
 export const bibtexEntries = {
 	'neurosymbolic-2025': String.raw`@inproceedings{skandalis-etal-2025-neurosymbolic,
@@ -61,6 +62,21 @@ export const bibtexEntries = {
     abstract = "La t{\^a}che de d{\'e}tection automatique de contradictions logiques entre {\'e}nonc{\'e}s en TALN est une t{\^a}che de classification binaire, o{\`u} chaque paire de phrases re{\c{c}}oit une {\'e}tiquette selon que les deux phrases se contredisent ou non. Elle peut {\^e}tre utilis{\'e}e afin de lutter contre la d{\'e}sinformation. Dans cet article, nous pr{\'e}sentons DACCORD, un jeu de donn{\'e}es d{\'e}di{\'e} {\`a} la t{\^a}che de d{\'e}tection automatique de contradictions entre phrases en fran{\c{c}}ais. Le jeu de donn{\'e}es {\'e}labor{\'e} est actuellement compos{\'e} de 1034 paires de phrases. Il couvre les th{\'e}matiques de l{'}invasion de la Russie en Ukraine en 2022, de la pand{\'e}mie de Covid-19 et de la crise climatique. Pour mettre en avant les possibilit{\'e}s de notre jeu de donn{\'e}es, nous {\'e}valuons les performances de certains mod{\`e}les de transformeurs sur lui. Nous constatons qu{'}il constitue pour eux un d{\'e}fi plus {\'e}lev{\'e} que les jeux de donn{\'e}es existants pour le fran{\c{c}}ais, qui sont d{\'e}j{\`a} peu nombreux.In NLP, the automatic detection of logical contradictions between statements is a binary classification task, in which a pair of sentences receives a label according to whether or not the two sentences contradict each other. This task has many potential applications, including combating disinformation. In this article, we present DACCORD, a new dataset dedicated to the task of automatically detecting contradictions between sentences in French. The dataset is currently composed of 1034 sentence pairs. It covers the themes of Russia{'}s invasion of Ukraine in 2022, the Covid-19 pandemic, and the climate crisis. To highlight the possibilities of our dataset, we evaluate the performance of some recent Transformer models on it. We conclude that our dataset is considerably more challenging than the few existing datasets for French."
 }`,
 	'aristotle-2016': aristotleBibtex,
+	'miwai-2027': miwai2027Bibtex,
+	'glow-2026': `@inproceedings{aljibbaoui2026evidence,
+  title = {{Evidence-Constrained NLI-Based Fact Verification with LLMs with Routed Knowledge-Graph Retrieval}},
+  author = {Aljibbaoui, Tala and Skandalis, Maximos and Sioutis, Michael},
+  editor = {Lisena, Pasquale and Ahmetaj, Shqiponja and Anjomshoaa, Amin and Bonifazi, Gianluca and Buchmann, Robert Andrei and Cirillo, Stefano and Ekaputra, Fajar J. and Ekelhart, Andreas and Gan, Lisa-Yao and Karagiannis, Dimitris and Koubarakis, Manolis and Neumaier, Sebastian and Pastor, Eliana and Pellegrino, Maria Angela and Plexousakis, Dimitris and Rabiei, Hamid and Shimizu, Cogan and Virgili, Luca and Xing, Yiwen and Zhao, Yihang},
+  booktitle = {ISWC 2026 Workshops Joint Proceedings},
+  series = {CEUR Workshop Proceedings},
+  volume = {4313},
+  year = {2026},
+  address = {Bari, Italy},
+  publisher = {CEUR-WS.org},
+  issn = {1613-0073},
+  note = {The Second Workshop on Graph-enhanced LLMs for trustwOrthy Web data management (GLOW'26), 25--26 October 2026},
+  url = {https://ceur-ws.org/Vol-4313/glow-paper3.pdf}
+}`,
 	'few-shot-2026': String.raw`@report{dievart:hal-05649167,
   TITLE = {{Fine-tuning avec peu d'exemples et few-shot learning avec des LLMs pour les t{\^a}ches d'inf{\'e}rence textuelle et de d{\'e}tection automatique de contradictions pour le fran{\c c}ais}},
   AUTHOR = {Dievart, Colin and Ammari, Reda and Aljibbaoui, Tala and Skandalis, Maximos and Sioutis, Michael},

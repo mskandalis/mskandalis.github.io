@@ -1,4 +1,5 @@
 ---
+import { Download } from '@lucide/astro';
 import { education, honoursAwardsScholarships, seasonalSchools } from '../data/academic';
 import AcademicPage from '../layouts/AcademicPage.astro';
 ---
@@ -25,7 +26,23 @@ import AcademicPage from '../layouts/AcademicPage.astro';
 								<h3>{item.title}</h3>
 								<p>{item.detail}</p>
 							</div>
-							{item.href && <a class="academic-link" href={item.href} target="_blank" rel="noreferrer">{item.linkLabel}</a>}
+							{
+								item.href && (
+									<div class="academic-link-group academic-document-links">
+										<a class="academic-link" href={item.href} target="_blank" rel="noreferrer">{item.linkLabel}</a>
+										{
+											item.slidesHref && (
+												<span class="academic-document-actions">
+													<a class="academic-link" href={item.slidesHref} target="_blank" rel="noreferrer">Defence slides</a>
+													<a class="academic-download-link" href={item.slidesHref} download="PhD_defence_slides_Maximos_Skandalis.pdf" aria-label="Download PhD defence slides (PDF)" title="Download PhD defence slides (PDF)">
+														<Download aria-hidden="true" size={15} stroke-width={1.8} />
+													</a>
+												</span>
+											)
+										}
+									</div>
+								)
+							}
 						</article>
 					))
 				}

@@ -1313,6 +1313,28 @@ a {
 	justify-content: flex-end;
 }
 
+.academic-document-links {
+	max-width: none;
+	align-items: center;
+}
+
+.academic-document-actions {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.3rem;
+}
+
+.academic-download-link {
+	display: inline-grid;
+	width: 1.75rem;
+	height: 1.75rem;
+	place-items: center;
+}
+
+.academic-download-link:hover {
+	color: var(--signal);
+}
+
 .research-profile-rail {
 	display: grid;
 	gap: 0.75rem;

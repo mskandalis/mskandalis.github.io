@@ -77,6 +77,28 @@ export const publications = [
 
 export const coAuthoredPublications = [
 	{
+		year: '2027',
+		role: 'Co-author',
+		title: 'Few-Shot Learning for Low-Resource Natural Language Inference for French',
+		authors: 'Colin Dievart, Reda Ammari, Tala Aljibbaoui, Maximos Skandalis, and Michael Sioutis.',
+		venue: 'In Daphne Teck Ching Lai, Yun Li Lee, Chattrakul Sombattheera, Sheela Ramanna, and Mengjun Hu (eds.), Multi-disciplinary Trends in Artificial Intelligence, MIWAI 2026, Proceedings, Part I, pages 104–118. Lecture Notes in Computer Science. Singapore: Springer Nature Singapore. ISBN 978-981-92-6513-8.',
+		summary: 'Few-shot learning and parameter-efficient fine-tuning for low-resource natural language inference in French.',
+		href: 'https://link.springer.com/chapter/10.1007/978-981-92-6513-8_9',
+		linkLabel: 'Springer',
+		bibtexKey: 'miwai-2027',
+	},
+	{
+		year: '2026',
+		role: 'Co-author',
+		title: 'Evidence-Constrained NLI-Based Fact Verification with LLMs with Routed Knowledge-Graph Retrieval',
+		authors: 'Tala Aljibbaoui, Maximos Skandalis, and Michael Sioutis.',
+		venue: 'The Second Workshop on Graph-enhanced LLMs for trustwOrthy Web data management (GLOW’26), in ISWC 2026 Workshops Joint Proceedings, CEUR Workshop Proceedings, volume 4313, Bari, Italy, 25–26 October 2026.',
+		summary: 'Evidence-constrained fact verification with LLMs and routed knowledge-graph retrieval.',
+		href: 'https://ceur-ws.org/Vol-4313/glow-paper3.pdf',
+		linkLabel: 'CEUR-WS',
+		bibtexKey: 'glow-2026',
+	},
+	{
 		year: '2026',
 		role: 'Co-author',
 		title:
@@ -110,6 +132,7 @@ export const education = [
 		detail: 'LIRMM, CNRS & University of Montpellier, France.',
 		href: 'https://theses.fr/s355752',
 		linkLabel: 'Thesis record',
+		slidesHref: '/documents/PhD_defence_slides_Maximos_Skandalis.pdf',
 	},
 	{
 		year: 'MSc',
