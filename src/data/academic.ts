@@ -127,9 +127,9 @@ export const coAuthoredPublications = [
 export const education = [
 	{
 		year: 'PhD',
-		current: true,
+		level: 'Completed degree',
 		title: 'PhD, Computer Science and AI',
-		detail: 'LIRMM, CNRS & University of Montpellier, France.',
+		detail: 'LIRMM, CNRS & University of Montpellier, France. PhD awarded the European Doctorate label.',
 		href: 'https://theses.fr/s355752',
 		linkLabel: 'Thesis record',
 		slidesHref: '/documents/PhD_defence_slides_Maximos_Skandalis.pdf',
@@ -267,6 +267,12 @@ export const publicOutreach = [
 		date: '2026.01.23',
 		title: 'Representation of Doctoral School 166: Information, Structures and Systems (I2S)',
 		detail: 'Testimonials by doctoral students from the seven Doctoral Schools associated with the Doctoral College. Welcome Day for PhD Candidates, Doctoral College of the University of Montpellier.',
+	},
+	{
+		date: '2024.05.28',
+		title: 'Cordées de la Réussite',
+		titleLanguage: 'fr',
+		detail: 'Hosted two first-year high school students interested in computer science at LIRMM as part of this University of Montpellier programme. Activities included a tour of the facilities and presentations of academic programmes and research projects.',
 	},
 	{
 		date: '2024.01.19',
@@ -492,11 +498,11 @@ export const supervisionProjects = [
 
 export const responsibilityItems = [
 	{
-		period: 'Current',
+		period: 'Doctoral research',
 		category: 'Research',
 		title: 'Doctoral researcher in artificial intelligence',
 		detail:
-			'Conducting doctoral research at LIRMM, CNRS & University of Montpellier on neurosymbolic natural language inference and contradiction detection.',
+			'Conducted doctoral research at LIRMM, CNRS & University of Montpellier on neurosymbolic natural language inference and contradiction detection.',
 	},
 	{
 		period: '2023-2026',
@@ -517,11 +523,11 @@ export const responsibilityItems = [
 		linkLabel: 'Supervision record',
 	},
 	{
-		period: 'Current',
+		period: 'Doctoral research',
 		category: 'Funding',
 		title: 'Public-interest research remit',
 		detail:
-			'Funded by the French Ministry of the Armed Forces through the Defence Innovation Agency and by the Cybersecurity Institute of Occitanie.',
+			'Doctoral research funded by the French Ministry of the Armed Forces through the Defence Innovation Agency and by the Cybersecurity Institute of Occitanie.',
 	},
 ];
 

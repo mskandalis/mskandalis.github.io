@@ -10,6 +10,7 @@ import {
 	researchProfiles,
 	researchRepositories,
 } from '../data/academic';
+import AcademicTitle from '../components/AcademicTitle.astro';
 import AcademicPage from '../layouts/AcademicPage.astro';
 ---
 
@@ -203,7 +204,7 @@ import AcademicPage from '../layouts/AcademicPage.astro';
 						<article class="academic-item">
 							<div class="academic-meta"><span>{item.date}</span><span>Outreach</span></div>
 							<div>
-								<h3>{item.title}</h3>
+								<h3><AcademicTitle title={item.title} titleLanguage={item.titleLanguage} /></h3>
 								<p>{item.detail}</p>
 							</div>
 						</article>

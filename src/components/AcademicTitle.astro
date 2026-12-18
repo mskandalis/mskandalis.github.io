@@ -4,13 +4,14 @@ import type { FrenchOrdinalTitle } from '../data/academic';
 interface Props {
 	title: string;
 	frenchOrdinalTitle?: FrenchOrdinalTitle;
+	titleLanguage?: string;
 }
 
-const { title, frenchOrdinalTitle } = Astro.props;
+const { title, frenchOrdinalTitle, titleLanguage } = Astro.props;
 ---
 
 {
 	frenchOrdinalTitle ? (
 		<><i lang="fr">{frenchOrdinalTitle.edition}<sup>{frenchOrdinalTitle.ordinalSuffix}</sup> {frenchOrdinalTitle.name}</i>{' '}{frenchOrdinalTitle.trailingText}</>
-	) : title
+	) : titleLanguage ? <i lang={titleLanguage}>{title}</i> : title
 }

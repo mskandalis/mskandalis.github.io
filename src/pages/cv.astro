@@ -26,6 +26,7 @@ import SiteFavicon from '../components/SiteFavicon.astro';
 type CvEntry = {
 	title: string;
 	frenchOrdinalTitle?: FrenchOrdinalTitle;
+	titleLanguage?: string;
 	detail: string;
 	date: string;
 	href?: string;
@@ -50,8 +51,8 @@ const cvSections: CvSection[] = [
 			{
 				title: 'Doctoral researcher in artificial intelligence',
 				detail:
-					'Last-year PhD student at LIRMM, CNRS & University of Montpellier. Research on NLI, contradiction detection, and high-stakes language AI.',
-				date: 'Current',
+					'Doctoral research at LIRMM, CNRS & University of Montpellier on NLI, contradiction detection, and high-stakes language AI.',
+				date: 'Completed',
 			},
 		],
 	},
@@ -60,7 +61,7 @@ const cvSections: CvSection[] = [
 		entries: education.map((item) => ({
 			title: item.title,
 			detail: item.detail,
-			date: item.current ? 'Current degree' : item.level ? `${item.year} / ${item.level}` : item.year,
+			date: item.level ? `${item.year} / ${item.level}` : item.year,
 			href: item.href,
 			linkLabel: item.linkLabel,
 		})),
@@ -125,7 +126,7 @@ const cvSections: CvSection[] = [
 	},
 	{
 		label: 'Public outreach',
-		entries: publicOutreach.map((item) => ({ title: item.title, detail: item.detail, date: item.date })),
+		entries: publicOutreach.map((item) => ({ title: item.title, titleLanguage: item.titleLanguage, detail: item.detail, date: item.date })),
 	},
 	{
 		label: 'Appointment and funding',
@@ -201,7 +202,7 @@ const cvSections: CvSection[] = [
 				<h1 class="cv-name">Maximos<br /><em>Skandalis</em></h1>
 				<div class="cv-intro-copy">
 					<div class="micro-label">Curriculum vitae / 2026</div>
-					<p>Last-year PhD researcher in AI at LIRMM, CNRS & University of Montpellier.</p>
+					<p>PhD in computer science and artificial intelligence from LIRMM, CNRS & University of Montpellier.</p>
 					<a class="cv-contact" href="mailto:mskandalis@acm.org">
 						mskandalis@acm.org
 					</a>
@@ -225,7 +226,7 @@ const cvSections: CvSection[] = [
 											{section.entries.map((entry) => (
 												<article class="cv-entry">
 													<div>
-														<h3><AcademicTitle title={entry.title} frenchOrdinalTitle={entry.frenchOrdinalTitle} /></h3>
+														<h3><AcademicTitle title={entry.title} frenchOrdinalTitle={entry.frenchOrdinalTitle} titleLanguage={entry.titleLanguage} /></h3>
 														<p>{entry.detail}</p>
 														{
 															entry.href && (
@@ -245,7 +246,7 @@ const cvSections: CvSection[] = [
 						</section>
 					))
 				}
-				<p class="cv-footnote">Last updated July 2026. This CV grows with the work.</p>
+				<p class="cv-footnote">Last updated December 2026. This CV grows with the work.</p>
 			</div>
 		</main>
 		<BackToTop />

@@ -26,6 +26,7 @@ export type SearchEntry = {
 	href: string;
 	text: string;
 	title: string;
+	titleLanguage?: string;
 };
 
 const makeEntry = (category: string, href: string, title: string, text: string): SearchEntry => ({
@@ -42,7 +43,7 @@ export const siteSearchEntries: SearchEntry[] = [
 		'Page',
 		'/about/',
 		'About Maximos Skandalis',
-		'PhD researcher in artificial intelligence at LIRMM, CNRS & University of Montpellier. mskandalis@acm.org ORCID ResearchGate LinkedIn GitHub Google Scholar.',
+		'PhD in computer science and artificial intelligence from LIRMM, CNRS & University of Montpellier. mskandalis@acm.org ORCID ResearchGate LinkedIn GitHub Google Scholar.',
 	),
 	makeEntry(
 		'Page',
@@ -82,9 +83,10 @@ export const siteSearchEntries: SearchEntry[] = [
 	...researchPresentations.map((item) =>
 		makeEntry('Research / Presentation', '/research/#presentations', item.title, `${item.date} ${item.format} ${item.detail}`),
 	),
-	...publicOutreach.map((item) =>
-		makeEntry('Research / Public outreach', '/research/#outreach', item.title, `${item.date} ${item.detail}`),
-	),
+	...publicOutreach.map((item) => ({
+		...makeEntry('Research / Public outreach', '/research/#outreach', item.title, `${item.date} ${item.detail}`),
+		titleLanguage: item.titleLanguage,
+	})),
 	...researchProfiles.map((item) => makeEntry('Research / Profile', '/research/', item.label, `Research profile ${item.label}`)),
 	...researchRepositories.map((item) => makeEntry('Research / Repository', '/research/', item.label, `Research repository ${item.label}`)),
 	...education.map((item) =>

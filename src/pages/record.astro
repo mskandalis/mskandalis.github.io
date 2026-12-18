@@ -21,7 +21,7 @@ import AcademicPage from '../layouts/AcademicPage.astro';
 				{
 					education.map((item) => (
 						<article class="academic-item">
-							<div class="academic-meta"><span>{item.year}</span><span>{item.current ? 'Current degree' : item.level ?? 'Degree'}</span></div>
+							<div class="academic-meta"><span>{item.year}</span><span>{item.level ?? 'Degree'}</span></div>
 							<div>
 								<h3>{item.title}</h3>
 								<p>{item.detail}</p>

@@ -60,6 +60,11 @@ import { siteSearchEntries } from '../data/search';
 			superscript.textContent = ordinalSuffix;
 			frenchTitle.append(edition, superscript, ` ${name}`);
 			title.append(frenchTitle, ` ${trailingText}`);
+		} else if (entry.titleLanguage) {
+			const foreignTitle = document.createElement('i');
+			foreignTitle.lang = entry.titleLanguage;
+			foreignTitle.textContent = entry.title;
+			title.append(foreignTitle);
 		} else {
 			title.textContent = entry.title;
 		}
